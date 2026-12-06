@@ -8,11 +8,11 @@ assignees: ""
 
 ## Where you were
 
-Day, passage or dispatch, and the action you were about to take. Note the view or mode if it matters.
+Day, passage or dispatch, and the action you were about to take. Note whether you used AI Playtest View and the practice crew.
 
 ## What was unclear
 
-Quote the shortest useful excerpt. What did you understand it to mean? What was actually required, or what two interpretations seemed possible?
+Quote the shortest useful excerpt. What did you understand it to mean? What happened when you acted, or what two interpretations seemed possible?
 
 ## Suggested wording
 
